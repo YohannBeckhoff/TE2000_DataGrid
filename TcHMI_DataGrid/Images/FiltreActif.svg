@@ -1,0 +1,5 @@
+<!-- Filtre ACTIF (Bleu) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M3 4.5h18M6 9.5h12M9.5 14.5h5M11 19.5h2" 
+        stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+</svg>

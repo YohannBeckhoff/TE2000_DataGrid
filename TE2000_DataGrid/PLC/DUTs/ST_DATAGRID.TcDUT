@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_DATAGRID" Id="{7ab7db11-1ec7-4423-abdb-1d9df3d7e57a}">
+    <Declaration><![CDATA[TYPE ST_DATAGRID :
+STRUCT
+	sValue:STRING(20);
+	bValue:BOOL;
+	nValue:INT;
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

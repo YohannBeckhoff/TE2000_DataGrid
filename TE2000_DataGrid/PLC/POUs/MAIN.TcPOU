@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{ed387ccc-7f0b-4536-9b86-fd3a0a0486e6}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	tblstDatagrid:Array[0..10] of ST_DATAGRID;
+	i: INT;
+	bColdStart: BOOL := true;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF bColdStart THEN
+	
+
+	FOR i:= 0 TO 10 DO
+		tblstDatagrid[i].sValue :=Concat('Part ', TO_STRING(i));
+		tblstDatagrid[i].bValue:=i.0;
+		tblstDatagrid[i].nValue:=i;
+	END_FOR
+bColdStart:=FALSE;
+END_IF
+]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
